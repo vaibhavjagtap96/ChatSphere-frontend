@@ -21,13 +21,14 @@ export default function Register() {
 
   return (
     <div className="w-full h-screen flex items-center justify-center bg-[#e5ddd5] dark:bg-[#111b21]">
+   
       <div className="w-[400px] bg-white dark:bg-[#202c33] rounded-2xl shadow-xl p-8 flex flex-col items-center gap-6">
         {/* Header */}
         <div className="flex items-center gap-2">
           <div className="text-[#25D366] text-3xl">
             <BsWhatsapp />
           </div>
-          <h1 className="text-2xl font-semibold text-[#25D366]">ZenChat</h1>
+          <h1 className="text-2xl font-semibold text-[#25D366]">ChatSphere</h1>
         </div>
 
         {/* Title */}
@@ -36,7 +37,7 @@ export default function Register() {
             Create Account
           </h3>
           <p className="text-gray-500 dark:text-gray-300">
-            Join ZenChat and start connecting instantly
+            Join ChatSphere and start connecting instantly
           </p>
         </div>
 

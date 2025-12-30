@@ -38,7 +38,7 @@ export default function ProfileSidebar() {
           {user?.username || "User"}
         </h2>
         <p className="text-gray-500 dark:text-gray-400 mt-1">
-          {user?.bio || "Hey there! I am using ZenChat"}
+          {user?.bio || "Hey there! I am using ChatSphere"}
         </p>
       </div>
 

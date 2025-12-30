@@ -28,8 +28,8 @@ const SearchedUsersResultCard = ({ user }) => {
           <h3 className="font-medium text-[15px] text-gray-900 dark:text-gray-100">
             {user.username}
           </h3>
-          <p className="text-sm text-gray-500 dark:text-gray-400">
-            {user.bio || "Hey there! I'm using ZenChat."}
+          <p className="text-xs text-gray-500 dark:text-gray-400">
+            {user.bio || "Hey there! I'm using ChatSphere."}
           </p>
         </div>
       </div>

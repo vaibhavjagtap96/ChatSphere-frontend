@@ -25,7 +25,7 @@ export default function Login() {
           <div className="text-[#25D366] text-3xl">
             <BsWhatsapp />
           </div>
-          <h1 className="text-2xl font-semibold text-[#25D366]">ZenChat</h1>
+          <h1 className="text-2xl font-semibold text-[#25D366]">ChatSphere</h1>
         </div>
 
         {/* Title */}

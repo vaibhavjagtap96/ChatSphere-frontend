@@ -58,7 +58,7 @@ function App() {
                 </ChatProvider>
               </SocketProvider>
             </PrivateRoute>
-          }
+          }  
         />
       </Routes>
     </div>

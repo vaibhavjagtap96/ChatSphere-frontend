@@ -75,7 +75,7 @@ export default function Chat() {
 
                   {/* Title */}
                   <h1 className="text-3xl font-light mb-3 text-[#111b21] dark:text-white tracking-wide">
-                    Welcome to ZenChat
+                    Welcome to ChatSphere
                   </h1>
 
                   {/* Subtitle */}
@@ -99,7 +99,7 @@ export default function Chat() {
 
                 {/* Subtle Footer */}
                 <p className="absolute bottom-6 text-sm text-[#8696a0] dark:text-[#667781] italic">
-                  ZenChat © {new Date().getFullYear()} • Inspired by WhatsApp
+                  ChatSphere © {new Date().getFullYear()} • Inspired by WhatsApp
                 </p>
               </div>
             )}
